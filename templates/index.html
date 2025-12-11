@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="sl">
+<head>
+    <meta author>
+  <meta charset="utf-8">
+  <title>Meme Generator</title>
+  <link rel="stylesheet"  href="CSS.css">
+  <style>
+  </style>
+</head>
+<body>
+  <h1>Meme Generator</h1>
+  <p>Naloži sliko, vnesi zgornji in spodnji tekst ter klikni "Generiraj".</p>
+  <form method="post" enctype="multipart/form-data">
+    <input type="file" name="image" accept="image/*" required>
+    <input type="text" name="top_text" placeholder="Zgornji tekst (npr. KADAR...)">
+    <input type="text" name="bottom_text" placeholder="Spodnji tekst (npr. ...SI UTRUJEN)">
+    <button type="submit">Generiraj</button>
+  </form>
+</body>
+</html>
